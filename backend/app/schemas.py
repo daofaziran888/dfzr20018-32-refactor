@@ -29,3 +29,13 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+
+
+class ChecklistIssuePayload(BaseModel):
+    teams: list[str]
+    harvest_id: str
+    processing_id: str | None = None
+
+
+class ReviewSubmitPayload(BaseModel):
+    team: str
